@@ -1,5 +1,5 @@
-# Política de Privacidade NexVita
+# Política de Privacidade — NexVita
 
-Página pública da Política de Privacidade da NexVita, publicada em `privacidade.nexvita.com`.
+O endereço `privacidade.nexvita.com` redireciona para a Política de Privacidade vigente da NexVita em [https://www.nexvita.com/privacidade/](https://www.nexvita.com/privacidade/).
 
-Este repositório contém somente conteúdo público institucional. Não armazena credenciais, dados de leads, dados clínicos ou informações de clientes.
+Este repositório contém apenas a página pública de redirecionamento e a configuração de domínio do GitHub Pages.
